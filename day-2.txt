@@ -1,0 +1,152 @@
+Day-2
+
+What is cloud?
+
+Public cloud(AWS, Azure, GCP, Linod, digital ocean)
+Private cloud: Only a company can access
+hybrid: private & public
+
+Pay as you go,
+10vCPU, 20GB RAM, 1TB SSD/HDD
+
+health care(HIPAA)
+
+hardware, Security, Power supply, Cooling, Real estate
+
+
+
+
+OS: Windows, Linux
+RAM: 8GB
+CPU:
+
+Windows: 8GB RAM, 4vCPUs, 30GB, GUI
+
+
+Linux,
+Open source
+It works smoothly on low resources
+CLI
+
+
+Windows: XP, 7,8,10,11, Vista
+
+Linux: distros, distribution
+Linux torvard (unix -> Linux kernel, git)
+
+Debian: Ubuntu, Kali Linux (apt, apt-get, dpkg)
+Redhat: Enterprise, Amazon Linux, Centos (RPM, yum, dnf package managers)
+
+
+authentication & firewall
+
+1. something we know: Username and password
+2. something we have: Google authenticator
+3. something we are: fingerprint
+
+Linux: SSH (22) protocol
+Windows: RDP(3389)
+
+https://madhukarreddy.com:443 or https://madhukarreddy.com
+ protocol  domain/IP port number
+
+ports: 0-65535 
+
+HTTP: 80
+HTTPS: 443
+
+
+
+ubuntu AMI default username: ubuntu
+amazon-Linux: ec2-user
+
+ssh ubuntu@IP 
+
+
+Linux authentication:
+
+
+Password authentication
+SSH keys
+
+
+
+user types:
+1. regular users
+2. Admin users
+3. System users
+
+/ - root directory
+
+Folder - directory
+
+/home/ubuntu
+
+
+pwd: print working directory
+cd: Change directory
+mkdir: Create a directory
+
+
+command flags/option inputs
+
+uname 
+
+command --help or man command
+
+
+
+clear: to clear screen , shortcut: ctrl+l
+
+$: regular user
+#: root user
+
+whoami: shows user info
+id: shows user info with more details
+ls: it shows files and directories
+
+
+absolute path: cd /home/ubuntu
+relative path: cd ubuntu
+
+
+history: shows all previous commands we ran
+
+!number : to run a command from history
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

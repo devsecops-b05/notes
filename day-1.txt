@@ -1,0 +1,81 @@
+SDLC: software development life cycle
+
+   E-commerce
+
+ - Requirements gathering
+    Clothes, Mobiles, Laptops
+ - Planning and designing
+    Registration/sign up(sellers, customers)
+    Categories
+ - Development
+ - Testing
+ - Deployment (live)
+ - Maintenance (Cost optimization, Scalability, High availability)
+
+Stake holders:
+  - developers, Testers, Security teams, Manager, Customers
+
+Waterfall model
+  6-12 months - code ready
+  1 months - Test
+  
+
+Agile model:
+ - customer sign up - one week (sprints
+ - Seller sign up
+
+Agile with DevOps:
+  Production - Live
+  Development - Add EV bikes
+  Testing - 
+  Python(3.8)
+
+  Operations (3.7)
+
+  GitHub(remote repo), git(SCM), build, tests, delivery - CICD(jenkins/GitHub actions), Docker, K8S( Solution ), Terraform (IaC)
+
+Security: 
+
+DevSecOps: SonarQube, Vera code, SAST, DAST
+
+SLA: 99.95% , 99.90%
+
+P1 - 
+P2
+P3
+P4
+P5
+
+80,443(block)
+
+
+AWS account - UPI/Credit Card
+     ID - Aadhaar/PAN/Passport
+
+    EC2 - EBS - 1GB
+
+GitHub account
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
