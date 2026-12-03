@@ -1,0 +1,172 @@
+Day-3:
+
+CRUD
+
+Create
+Read
+Update
+Delete
+
+
+/home/ubuntu
+
+/root - home directory for root user
+
+/ - root directory
+
+cd - change directory
+cd or cd ~ : it takes to user's home directory
+cd .. : it takes one directory above
+
+mkdir - to create a directory
+
+ls : it shows files and directories
+ls -l : it gives output in long list format
+
+If somethings starts with dot(.) it's hidden
+
+ls -la
+
+
+
+/home - User's home directory
+/tmp - temporary files or directories
+/etc - configuration files
+/bin - binaries or commands
+/var/log - log files
+   
+
+
+nginx - /var/log/nginx
+        /var/log/application
+
+
+touch filename - to create an empty file
+
+cat - to read files and to create files
+
+
+which pwd
+
+cat > filename : enter -> ctrl+ctrl create a file using cat
+
+cat > filename: it's a dangerous command, it overrides existing content
+
+cat >> filename: to append in next line
+
+
+
+
+Linux editors: Vim or vi and Nano
+
+
+
+public key: /home/ubuntu/.ssh/authorized_keys
+
+
+
+rm: to remove files
+
+rm -rf: to remove directories forcefully
+
+copy: to copy files or directories
+
+cp source destination
+cp -r : to copy directories
+
+mv: to move files or directories and we can use it for rename as well
+
+
+wget : to download something from the internet
+
+curl: to browse an application or we can download files/folders as well
+
+cat 
+
+head: by default it shows first 10 lines
+
+tail: by default it shows last 10 lines
+
+tail -20 : it prints last 20 lines
+
+less : it shows page by page
+
+| : to send one command output to another command as an input
+
+echo "Hello world!"
+
+
+ubuntu : x :1000:1000:Ubuntu:/home/ubuntu:/bin/bash
+
+
+cut -d ":" -f 1
+
+
+cut -d ":" -f 3 /etc/passwd or cat /etc/passwd | cut -d ":" -f 1,3
+
+
+cat /etc/passwd | awk -F ":" '{print $1,$3}'
+
+cat /etc/passwd | awk -F ":" '$3>999 {print $1,$3}'
+
+
+
+
+root user UserID: 0
+regular user's USerIDs: >= 1000
+System users's UserID: < 1000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
