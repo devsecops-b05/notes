@@ -1,0 +1,216 @@
+Day-4:
+
+grep,vi or VIM editor 
+
+grep - to filter information
+
+
+cat filename.txt | grep "wp-admin"
+
+or  
+grep "wp-admin" filename.txt
+grep -i : it ignores the case
+
+grep -n : it shows matching line number
+grep -c: it shows count
+grep -v : shows invert match
+
+vi or vim
+
+vi test.txt
+
+command mode(ESC), insert mode  and colon(:) mode
+
+i: inster mode
+press esc to get into command mode
+
+:wq - write and save
+
+:q! - force quit
+:wq! - write and quit forcefully
+
+:set nu or set number -: to set numbers
+:set nonu
+:15 : to jump curser to line number 15
+shift+g: to go to last line
+gg - to go top of the file
+
+shift+4: to go to end of the line
+/word-to-search then press enter, n for next
+
+:14d, it deletes line number 14
+u: undo
+ ctrl+r: to redo
+
+dd: to delete current line
+
+%d: to delete everything
+
+:%s/word-to-search/word-to-be-replaced - it replaces only first occurrence
+
+:%s/word-to-search/word-to-be-replaced/g - it replace globally
+
+
+yy: to copy current line
+p: to paste
+o: to go to insert mode in next line
+
+shift + zz: save and quit
+
+:noh - no highlight
+x : to delete a character
+
+
+User management:
+
+IAM(Identity and access management)
+AD(active directory) 
+
+
+users
+groups
+role
+permissions
+
+junior-engineers
+team leads
+devops-seniors
+
+
+useradd username : to add a user
+
+id username
+
+cat /etc/passwd - contains all user's information
+cat /et/group - contains all group's information
+
+groupadd group-name : to add a group
+
+usermod - to modify user information
+
+
+usermod -g groupname username
+
+passwd james : to change password of James's user
+
+
+
+
+
+to modify ssh configuration: /etc/ssh/sshd_config
+
+ to restart ssh service: systemctl restart sshd
+
+
+
+
+/etc/sudoers or visudo
+
+
+
+usermod -G wheel james
+usermod -aG wheel james
+
+ gpasswd -d james wheel : to remove james user from wheel group
+ gpasswd -d username groupname
+
+
+
+/etc/sudoers.d/james
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
