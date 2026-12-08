@@ -1,0 +1,100 @@
+Day-6:
+
+3 tier application
+
+Frontend - http servers (Nginx, apache, IIS (Microsoft) web/http
+backend/application - java (application servers: tomcat, glassfish, Litespeed etc)
+Database -
+
+
+Database- MySQL RDBMS ( tables, rows, and columns)
+  Schema/Database
+
+Backend - Application code ( JSON
+
+   {
+  "name": "DevOps",
+  "age": 10
+}
+
+Frontend - Beautify
+
+
+EC2 ( virtual/physical) - 
+
+
+MySQL
+
+show databases; to see databases
+use database-name
+
+show tables;
+
+select * from products;
+
+
+
+Language     extension    build_tool          build_file
+
+ Nodejs       .js           npm               package.json  
+ Java         .java         mvn/gradle/ant    pom.xml
+ Python        .py          pip                requirements.txt
+ 
+
+
+
+
+
+1.Create a Linux machine
+2.Create a directory ( mkdir /opt/app) Clone the repository
+3.Download nodejs npm and mysql-client
+4. Install dependencies (npm I or npm install)
+5. Start the application  
+   
+
+
+user
+root/admin
+system users - 
+
+systemctl enable mysql
+
+sudo useradd --system --home /opt/app  -s /sbin/nologin appuser
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

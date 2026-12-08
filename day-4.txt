@@ -119,6 +119,7 @@ usermod -aG wheel james
 /etc/sudoers.d/james
 
 
+Permissions: chmod, rwx
 
 
 
