@@ -1,3 +1,146 @@
 Day-5:
 
 
+userad
+groupadd
+usermod
+
+permissions
+
+sudo ( ubuntu)
+
+wheel (redhat or centos or Amazon-Linux)
+
+
+vi /etc/sudoers
+
+
+/etc/sudoers.d/
+
+to delete user:   userdel james
+
+-rw     -rw-    r-- 1   james  james   12 Dec  7 14:20 notes.txt
+ owner  group   others  owner  group
+
+read(r) - 4
+write(w) - 2
+execute(x) - 1
+
+
+chown username:groupname file/folder
+
+
+chmod 
+
+-rw-rw-r-- 1 james devops   12 Dec  7 14:20 notes.txt
+
+chmod g+xwr notes.txt
+chmod g-w notes
+
+
+Compression and tarball
+
+tar -czvf backup.tar.gz files/folder
+
+tar -xzvf filename.gz - to extract files/folders
+
+tar -tf filename.gz  - to read content without extracting
+
+
+find path/folder -name file/folder-name 
+
+find / -name notes.txt : it looks for notes.txt
+
+find / -iname notes.txt : it looks for notes.txt, ignores the case
+
+
+1. Take backup of James files/folders
+2. Lock the user
+3. Lets forcefully logout james
+4. Delete the user
+
+
+
+/home/test/.ssh/authorized_keys
+
+
+
+cat /etc/os-release
+
+Package management:
+
+ubuntu - apt or apt-get
+
+repo list
+
+ubuntu: /etc/apt/sources.list
+
+
+
+sudo apt install unzip
+
+Centos or Redhat or Amazon-Linux
+
+yum or dnf
+
+dnf install unzip
+
+
+
+
+
+apt install nginx -y
+
+apt search 
+apt remove nginx
+
+
+
+Service management:
+
+
+systemctl restart sshd
+systemctl status nginx
+systemctl start nginx
+systemctl stop nginx
+systemctl enable nginx
+systemctl disable nginx
+
+
+process management:
+
+ps: it shows current user processes
+ps aux:  it shows all processes
+
+ps -u ubuntu: it shows only ubuntu user's process
+
+kill PID - to kill a process graceful
+
+kill -9 PID - to kill forcefully
+
+top : to show system information/resource utilization
+htop: it shows colorfully
+
+foreground: it runs on terminal, fg
+background:   command &
+
+
+
+Network management commands:
+
+netstat or ss
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
