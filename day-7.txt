@@ -1,0 +1,105 @@
+Day-7:
+
+
+
+2 ec2 machines
+
+1. MySQL server, we dumped data as well
+2. node
+
+
+Application server:
+
+1. Download the code
+2. install dependencies npm I or npm install
+3. Update environment variables (.env)
+4. Start the application ( node server.js)
+5. Add a system user
+6. Create a service file
+7. Enable application
+
+vi /etc/systemd/system/backend.service
+
+
+
+mysql -h 172.31.40.7 -u shopuser -p
+mysql port: 3306 
+
+update mysql configuration file:  vi /etc/mysql/mysql.conf.d/mysqld.cnf
+
+
+API = Application Programming Interface
+
+Front end
+
+HTTP methods
+
+GET: to read
+POST: to create information
+PUT: to update method
+DELETE: to delete information
+
+
+
+HTTP servers: Nginx, apache, IIS
+
+
+apt update && apt install nginx -y
+
+apt update ; apt install nginx -y
+
+apt install -y nodejs npm
+
+default location for nginx files: /var/www/html
+
+
+
+
+/etc/sudoers.d/
+
+
+/etc/nginx/sites-available/default
+
+/etc/nginx/sites-enabled/
+
+
+
+80, 443
+
+Proxy:
+
+1. Forward proxy
+
+   VPN, client aware
+
+2. Reverse proxy
+  . We can use it as Load balancer as well
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
