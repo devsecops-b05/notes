@@ -1,0 +1,72 @@
+Day-8:
+
+DNS: Domain Name system
+
+
+It converts Ips to domains, and domains to IPs
+
+
+
+Domain registrars,(domain manager): Godaddy, AWS, Google, Hostinger, Namecheap
+
+devopsb05.shop - Top Level Domain( .shop, .ai, .com, .in, .online)
+
+devopsb05 - sTLD ( Second level TLD)
+
+www.devopsb05.shop - Subomain
+test.infra.devopsb05.shop
+
+13 root servers
+
+
+110 rupees, .shop(TLD)
+
+
+Name server: Entry point
+
+A: IPv4
+AAAA: IPv6
+www.devopsb05.shop -> www.google.com (CNAME)
+MX: Email records
+TXT: Verification  ( LetsEncrypt - TLS, apple.com)
+
+
+aws365.shop - apex, root, naked 
+
+TTL : time to live (600)
+
+aws365.shop - 100.53.9.92
+
+
+
+certbot certonly --manual --preferred-challenges=dns --key-type rsa --email info@aws365.shop \
+--server "https://acme-v02.api.letsencrypt.org/directory" --agree-tos -d *.aws365.shop -d aws365.shop
+
+
+CA: Certificate Authority ( letsencrypt)
+
+
+
+/etc/letsencrypt/live/aws365.shop/fullchain.pem
+/etc/letsencrypt/live/aws365.shop/privkey.pem
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
