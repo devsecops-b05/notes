@@ -1,0 +1,46 @@
+Day-9:
+
+
+HTTP Status codes, HTTP Methods, Nginx load balancer
+
+
+1XX - informational codes
+2XX - Success or OK 
+3XX - redirectional code 301, 302 80 -> 443
+4XX - Client side error
+      401 - unauthorized
+      403 - forbidden
+      404 - not found
+5XX - Server side error
+
+
+
+HTTP methods
+
+
+CRUD
+
+Create
+Read
+Update
+Delete
+
+GET - to get information
+POST - to create information
+DELETE - to delete information
+PUT - to update information
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
