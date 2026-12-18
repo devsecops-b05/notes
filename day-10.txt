@@ -1,1 +1,87 @@
 AWS Architecture
+
+Region: geographical locations
+
+1. High availability
+2. Low latency
+3. Disaster recovery
+4. Compliance
+5. Global reach
+
+
+Virtualization
+
+Hypervisor (virtualbox) - type-2
+Hypervisor bare metals - type-1
+
+
+192.168.0.0/16
+
+
+
+192.168.0.0   = 32 bit address  (IPv4)
+8   8   8  8  = 32
+
+
+
+IPv6 = 128 bit address
+2405:201:c027:7863:609a:e235:fb34:576a
+
+
+class A
+10.0.0.0 - 10.255.255.255
+
+
+Class B
+172.16.0.0 - 172.31.0.0
+
+Class C
+
+192.168.0.0 - 192.168.255.255
+
+192.168.0.0/16
+
+32-16 = 16 = 2 power 16 = 65536
+
+
+192.168.0.0/24 = 32-24 = 8   2 power 8 = 256-5 = 251 available
+
+
+5 IPs reserved
+
+192.168.0.0
+192.168.0.1
+192.168.0.2
+192.168.0.3
+
+192.168.0.255
+
+192.168.0.0-255/24
+
+192.168.1.0-255/23  = 32-23 = 9 2 power 512
+
+192.168.1.0
+192.168.1.1
+192.168.1.2
+192.168.1.3   512 IPS
+192.168.1.4
+
+192.168.1.255
+
+192.168.2.0-255
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
