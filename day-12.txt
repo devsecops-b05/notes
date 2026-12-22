@@ -1,0 +1,9 @@
+
+Grant making:
+
+client-a
+client-b
+management-vpc
+
+VPC Peering can be made between VPC in same region or different or different account
+We must not have overlapping CIDRs
