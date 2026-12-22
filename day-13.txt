@@ -1,0 +1,30 @@
+
+Security group and NACL( Network Access Control List), WAF
+
+Security group (Virtual Firewall)
+
+Stateful firewall
+
+In SG everything is denied by default
+Only WHitelisting
+
+
+ENI: Elastic Network Interface
+
+
+
+inbound rules
+outbound rules
+
+
+NACL, we apply them at subnets
+We can block IP address, we can block specific ports as well
+
+
+
+
+
+
+
+
+

@@ -1,2 +1,8 @@
 VPC architecture:
 
+Subnets (public and private)
+route tables and routes
+internet gateway
+NAT gateway
+
+
