@@ -1,0 +1,71 @@
+Elastic compute cloud (EC2)
+
+Memory (RAM)
+CPU
+Storage
+
+t3.micro (t1, t2, t3 and t4) - General purpose (web, database)
+
+Compute optimized( CPU optimized)
+Memory optimized ( RAM optimized)
+GPU optimized (AI workloads)
+HPC: NASA, ISRO, Weather
+
+
+EC2 billed per hour
+
+t3.medium(windows) = 365 = $526 
+t3.medium(Linux) =  365 days $365 
+
+
+
+
+On-demand t3.medium($30 for 30 days) $365 for a year
+Reserved Instances - up to 40-70%  18  $213
+Spot instances   - up to 90% 2 mins notification
+
+
+Compliance
+
+GDPR
+HIPAA
+PCI
+
+
+EBS Volume
+
+Format -> file system -> mount 
+
+EFS - Ready made disk - we can attach it to multiple instances
+
+Instance store: it usually works fastly
+
+Ephermal in 
+
+
+Swapfile ( 6GB + 6GB)
+pagefile
+We can use it for cache
+
+Custom AMI with packer
+
+packer build --var-file variables.json nginx.json
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
