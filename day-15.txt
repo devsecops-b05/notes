@@ -1,0 +1,49 @@
+EBS
+
+EIPs: Static IP
+
+lsblk: to list block devices
+
+df -h
+
+
+
+create an EBS volume
+
+run lsblk command
+
+Format the disk - cfdisk or fdisk 
+
+cfdisk /dev/nvme1n1
+
+
+create file system
+
+mkfs.ext4 /dev/nvme1n1p1
+
+we have to mount disk
+
+mount /dev/nvme1n1p1 /data
+
+
+/etc/fstab
+
+UUID="3f6701ea-8f98-43b3-9c27-8e8af3e7a96a" /data defaults 0 0
+
+
+
+growpart /dev/nvme0n1 1
+
+resize2fs /dev/nvme0n1p1
+
+
+
+
+
+
+
+
+
+
+
+
