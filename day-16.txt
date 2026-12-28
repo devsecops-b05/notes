@@ -1,0 +1,82 @@
+SSL/TLS 1.3
+
+Network Load balancer
+
+Secure Socket Layer
+TLS: transport layer security
+
+
+http: plain text protocol
+https: secure
+
+CA: Certificate authority (godady, AWS, google, Letsencrypt, Komodo, Azure)
+
+
+
+
+
+Asymmetric: different keys (TLS keys, public and private
+Symmetric: same keys
+
+
+
+devopsb05.shop - root domain, naked, apex 
+
+app1.devopsb05.shop
+cdn.devopsb05.shop
+  
+*.devopsb05.shop
+
+
+
+Network Loadbalancer - Layer-4
+Application Loadbalancer - Layer-7
+
+Gateway loadabalancer - 3rd party apps
+Classic Loadbalancer
+
+
+TCP: connection oriented protocol( web application)
+
+UDP: Connection-less protocol ( Online meeting, DNS, gaming, Live streaming)
+
+NLB not be used:
+1. it does not support http to https redirection
+2. It does support path based routing ( devopsb05.shop/api,devopsb05.shop/movies)
+3. it does not support WAF
+4.Blue green, canary deployment
+
+
+
+
+
+ALB:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
