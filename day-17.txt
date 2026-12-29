@@ -1,0 +1,27 @@
+Application Load Balancer
+
+WAF ( web application Firewall)
+
+Blue-green deployment
+
+
+devopsb05.shop/api - TG
+devopsb05.shop/demo - TG
+
+
+SG- 
+NACL: 
+
+XSS
+SQLI - ' OR 1=1 --
+Rate limiting - DDOS
+
+
+
+
+
+
+
+
+
+
